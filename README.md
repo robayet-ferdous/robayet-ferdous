@@ -1,186 +1,113 @@
-<!-- ======================= HEADER ======================= -->
+# 👋 Hi there! I'm Robayet Ferdous
 
 <div align="center">
 
-# 👋 Hey! I'm **Robayet Ferdous**
+## I'm Robayet Ferdous
 
-### 📱 Flutter Developer | 🎓 Software Engineering Student
+### Software Engineering Student | Flutter Developer
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=00BFFF&center=true&vCenter=true&width=700&lines=Flutter+Developer+%F0%9F%93%B1;Dart+%7C+Flutter+%7C+Firebase;REST+API+%26+Postman+Explorer+%F0%9F%94%A5;Learning+Backend+Development+%F0%9F%A7%A9;Building+Apps+That+Solve+Problems+%F0%9F%92%A1" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Flutter+Developer+%F0%9F%93%B1;Dart+%7C+Flutter+%7C+Firebase;REST+API+%26+Postman+Explorer;Learning+Backend+Development;Building+Apps+That+Solve+Problems" />
 
-<br>
+<br/>
 
-<a href="https://github.com/Codin4All">
-<img src="https://komarev.com/ghpvc/?username=Codin4All&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
-</a>
+<img src="https://komarev.com/ghpvc/?username=Codin4All&label=Profile%20Views&color=0e75b6&style=flat" />
 
-<a href="https://github.com/Codin4All?tab=followers">
-<img src="https://img.shields.io/github/followers/Codin4All?style=for-the-badge&logo=github&label=Followers" />
-</a>
+<img src="https://img.shields.io/github/followers/Codin4All?label=Followers&style=flat&color=blue" />
 
 </div>
 
 ---
 
-<!-- ======================= ABOUT ME ======================= -->
+## Professional Profile
 
-## 🧑‍💻 About Me
+I'm a Software Engineering student and a passionate Flutter Developer who enjoys building modern, responsive, and user-friendly mobile applications.
 
-> **"Code. Learn. Build. Repeat."**
+I specialize in Flutter and Dart development, with a growing interest in REST API integration, Firebase, databases, and Backend Development.
 
-I'm a **Software Engineering student** and a passionate **Flutter Developer**
-who enjoys building modern and user-friendly mobile applications.
-
-I'm currently focused on improving my Flutter development skills while
-exploring REST APIs, Postman, Firebase, databases and the fundamentals of
-Backend Development.
-
-### What I Do
-
- Build mobile applications using **Flutter & Dart**
- Work with **Firebase**
- Integrate **REST APIs**
- Test APIs using **Postman**
- Work with **MySQL**
- Use **Git & GitHub** for version control
- Learn the fundamentals of **Backend Development**
- Practice programming and problem solving with **C++**
+- **Currently:** Developing mobile applications using Flutter and Dart.
+- **Core Strength:** Building user-friendly mobile interfaces and integrating REST APIs.
+- **Backend Interest:** Exploring Firebase, MySQL, and Backend Development fundamentals.
+- **API Testing:** Practicing API testing and debugging using Postman.
+- **Problem Solving:** Improving programming skills through C++ and Dart.
 
 ---
 
-<!-- ======================= TOOLS & TECHNOLOGIES ======================= -->
+## Skills and Tools
 
-## 🛠️ Tools & Technologies
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=flutter,dart,firebase,mysql,postman,cpp,git,github,vscode,androidstudio" />
-
-<br><br>
-
-`Flutter` • `Dart` • `Firebase` • `REST API` • `Postman` • `MySQL` • `C++` • `Git` • `GitHub`
-
-</div>
+- **Programming Languages:** C, C++, Dart, Java (Learning)
+- **Mobile App Development:** Flutter
+- **State Management:** Provider, GetX, BLoC (Learning)
+- **Backend & Database:** Firebase, MySQL, REST APIs
+- **API Testing:** Postman
+- **Tools & Version Control:** Git, GitHub
+- **IDEs:** Visual Studio Code, Android Studio
+- **Currently Learning:** Backend Development, Clean Architecture, Advanced Flutter
 
 ---
 
-<!-- ======================= WHAT I BUILD ======================= -->
+## What I Build
 
-## 🚀 What I Build
+### 📱 Mobile Application Development
 
-<div align="center">
+Building modern mobile applications using Flutter and Dart, focusing on clean UI, functionality, and smooth user experiences.
 
-<table>
-<tr>
+### 🌐 REST API Integration
 
-<td align="center" width="50%">
+Connecting Flutter applications with REST APIs, handling JSON data, and implementing CRUD operations.
 
-### 📱 Mobile Applications
+### 🔥 Firebase Applications
 
-Building modern mobile applications
-with **Flutter & Dart**, focusing on
-clean UI and smooth user experience.
+Exploring Firebase services and integrating backend functionality into mobile applications.
 
-</td>
+### 💻 Programming & Problem Solving
 
-<td align="center" width="50%">
-
-### 🌐 API Integration
-
-Working with **REST APIs**, CRUD
-operations and API testing using
-**Postman**.
-
-
-<td align="center" width="50%">
-
-</td>
-
-</tr>
-</table>
-
-</div>
+Practicing programming concepts, algorithms, and logical problem-solving using C++ and Dart.
 
 ---
 
-<!-- ======================= PROJECTS ======================= -->
+## Featured Projects
 
+### 📱 Flutter Mobile Applications
 
-**Flutter • Dart • REST API 
+A collection of mobile applications developed while learning Flutter and Dart.
 
-</td>
+**Technologies:** Flutter • Dart
 
-<td width="50%">
+### 🔐 REST API CRUD Application
 
-### 🔐 REST API CRUD
+A Flutter application demonstrating REST API communication and complete CRUD operations.
 
-A Flutter application demonstrating
-REST API communication and complete
-CRUD operations.
+**Technologies:** Flutter • REST API • Postman
 
-**Flutter • REST API • Postman**
+### 🛒 E-Commerce Application
 
-</td>
+Working on an e-commerce mobile application with modern UI and mobile app development concepts.
 
-</tr>
-
-<tr>
-
-<td width="50%">
-
-### 📱 Flutter Class Projects
-
-A collection of Flutter applications
-developed while learning mobile
-application development.
-
-**Flutter • Dart 
-
-</td>
-
-<td width="50%">
+**Technologies:** Flutter • Dart • REST API
 
 ### 👨‍💻 Programming Projects
 
-Academic and personal projects
-focused on programming and
-problem solving.
+Academic and personal projects focused on programming fundamentals and problem-solving.
 
-**C++ • Dart • Algorithms**
+**Technologies:** C++ • Dart • Algorithms
 
-</td>
+---
 
-</tr>
+## GitHub Analytics
 
-</table>
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Codin4All&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10" />
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Codin4All&layout=compact&theme=tokyonight&hide_border=true&border_radius=10" />
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com/?user=Codin4All&theme=tokyonight&hide_border=true&border_radius=10" />
 
 </div>
 
 ---
-
-<!-- ======================= GITHUB ANALYTICS ======================= -->
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Codin4All&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12" />
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Codin4All&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" />
-
-</div>
-
-<br>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com/?user=Codin4All&theme=tokyonight&hide_border=true&border_radius=12" />
-
-</div>
-
----
-
-<!-- ======================= CONTRIBUTION ======================= -->
 
 ## 🐍 Contribution Journey
 
@@ -192,29 +119,16 @@ problem solving.
 
 ---
 
-<!-- ======================= CURRENTLY LEARNING ======================= -->
+## Currently Learning
 
-## 🎯 Currently Learning
-
-<div align="center">
-
-`Flutter Advanced Development`  
-↓  
-`REST API Integration`  
-↓  
-`Postman & API Testing`  
-↓  
-`Firebase`  
-↓  
-`Backend Development Fundamentals`  
-↓  
-`Clean Architecture`
-
-</div>
+- Advanced Flutter Development
+- REST API Integration
+- Postman & API Testing
+- Firebase
+- Backend Development Fundamentals
+- Clean Architecture
 
 ---
-
-<!-- ======================= CONNECT ======================= -->
 
 ## 🤝 Let's Connect
 
