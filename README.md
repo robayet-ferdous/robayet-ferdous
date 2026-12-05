@@ -4,7 +4,13 @@
 
 ### Software Engineering Student | Flutter Developer
 
+<br/>
 
+<img src="https://komarev.com/ghpvc/?username=Codin4All&label=Profile%20Views&color=0e75b6&style=flat" />
+
+<img src="https://img.shields.io/github/followers/Codin4All?label=Followers&style=flat&color=blue" />
+
+</div>
 ---
 
 ## Professional Profile
