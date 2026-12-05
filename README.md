@@ -1,5 +1,3 @@
-# 👋 Hi there! I'm Robayet Ferdous
-
 <div align="center">
 
 ## I'm Robayet Ferdous
