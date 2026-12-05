@@ -4,13 +4,6 @@
 
 ### Software Engineering Student | Flutter Developer
 
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=Codin4All&label=Profile%20Views&color=0e75b6&style=flat" />
-
-<img src="https://img.shields.io/github/followers/Codin4All?label=Followers&style=flat&color=blue" />
-
-</div>
 
 ---
 
@@ -18,7 +11,7 @@
 
 I'm a Software Engineering student and a passionate Flutter Developer who enjoys building modern, responsive, and user-friendly mobile applications.
 
-I specialize in Flutter and Dart development, with a growing interest in REST API integration, Firebase, databases, and Backend Development.
+I specialize in Flutter and Dart development, with a growing interest in REST API integration, Firebase, databases.
 
 - **Currently:** Developing mobile applications using Flutter and Dart.
 - **Core Strength:** Building user-friendly mobile interfaces and integrating REST APIs.
