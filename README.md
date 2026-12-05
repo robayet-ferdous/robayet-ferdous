@@ -4,8 +4,6 @@
 
 ### Software Engineering Student | Flutter Developer
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Flutter+Developer+%F0%9F%93%B1;Dart+%7C+Flutter+%7C+Firebase;REST+API+%26+Postman+Explorer;Learning+Backend+Development;Building+Apps+That+Solve+Problems" />
-
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=Codin4All&label=Profile%20Views&color=0e75b6&style=flat" />
